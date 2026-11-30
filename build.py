@@ -89,7 +89,7 @@ def head(title, desc, path, extra=""):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;250;300;400;450;550;600;650;700;750;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/styles.css?v=2">{extra}
+  <link rel="stylesheet" href="/assets/styles.css?v=3">{extra}
 </head>
 <body>
 '''
@@ -174,10 +174,10 @@ def home():
   <section class="quicklinks">
     <div class="container">
       <div class="quicklinks-grid">
-        <a class="ql" href="{quote_link("Term life insurance")}"><span class="ql-icon">{ic("shield")}</span><span><strong>Life Insurance</strong><span>Term, whole and indexed life</span></span></a>
-        <a class="ql" href="{quote_link("Final expense")}"><span class="ql-icon">{ic("heart")}</span><span><strong>Final Expense</strong><span>Cover final costs with dignity</span></span></a>
-        <a class="ql" href="{quote_link("Mortgage protection")}"><span class="ql-icon">{ic("home")}</span><span><strong>Mortgage Protection</strong><span>Keep your family in the home</span></span></a>
-        <a class="ql" href="{quote_link("Annuities / retirement")}"><span class="ql-icon">{ic("sunrise")}</span><span><strong>Retirement</strong><span>Annuities and lifetime income</span></span></a>
+        <a class="ql" href="{quote_link("Term life insurance")}"><span class="ql-icon">{ic("shield")}</span><span class="ql-text"><strong>Life Insurance</strong><span>Term, whole and indexed life</span></span></a>
+        <a class="ql" href="{quote_link("Final expense")}"><span class="ql-icon">{ic("heart")}</span><span class="ql-text"><strong>Final Expense</strong><span>Cover final costs with dignity</span></span></a>
+        <a class="ql" href="{quote_link("Mortgage protection")}"><span class="ql-icon">{ic("home")}</span><span class="ql-text"><strong>Mortgage Protection</strong><span>Keep your family in the home</span></span></a>
+        <a class="ql" href="{quote_link("Annuities / retirement")}"><span class="ql-icon">{ic("sunrise")}</span><span class="ql-text"><strong>Retirement</strong><span>Annuities and lifetime income</span></span></a>
       </div>
     </div>
   </section>
