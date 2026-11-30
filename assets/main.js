@@ -26,6 +26,24 @@
     });
   }
 
+  // "Our Solutions" menu: tap to open on touch / small screens
+  document.querySelectorAll('.has-menu > button').forEach(function (b) {
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () {
+      var open = b.parentElement.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Contact page: preselect coverage type from ?interest=
+  var want = new URLSearchParams(window.location.search).get('interest');
+  var interestSel = document.getElementById('interest');
+  if (want && interestSel) {
+    Array.prototype.forEach.call(interestSel.options, function (o) {
+      if (o.text === want || o.value === want) interestSel.value = o.value;
+    });
+  }
+
   // Reveal on scroll
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && items.length) {
